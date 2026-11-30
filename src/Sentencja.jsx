@@ -1,7 +1,8 @@
-function Sentencja() {
+function Sentencja({ tekst, autor}) {
     return (
         <article className="sentencja">
-            <p>Początek jest najwazniejszą częscią pracy.</p>
+            <p>{tekst}</p>
+            <p className="autor">— {autor}</p>
         </article>
     );
 }
